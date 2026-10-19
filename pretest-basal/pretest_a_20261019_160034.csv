@@ -1,0 +1,5 @@
+Subject_ID,Age,Expertise,Hearing,Escucha_Vinilo,Equipo_Escucha,Entrenamiento_Estabilidad,Entrenamiento_Agudos,Entrenamiento_Silencio,Entrenamiento_Escena,Orden_Presentacion,Codigo_Muestra,Genero_Pasaje,Archivo,Score_Estabilidad,Score_Agudos,Score_Silencio,Score_Global,Timestamp
+a,1,Inexperto (Naïve / Consumidor),Sí (Sin problemas conocidos),Sí,a,Sí,Sí,Sí,Sí,1,527,Orquesta / pianissimo,527.wav,5,5,5,4,2026-10-19 16:00:17
+a,1,Inexperto (Naïve / Consumidor),Sí (Sin problemas conocidos),Sí,a,Sí,Sí,Sí,Sí,2,169,Mezcla estéreo pop / rock,169.wav,5,3,1,5,2026-10-19 16:00:23
+a,1,Inexperto (Naïve / Consumidor),Sí (Sin problemas conocidos),Sí,a,Sí,Sí,Sí,Sí,3,812,Batería / platillos,812.wav,4,4,3,5,2026-10-19 16:00:29
+a,1,Inexperto (Naïve / Consumidor),Sí (Sin problemas conocidos),Sí,a,Sí,Sí,Sí,Sí,4,304,Piano / cuerdas sostenidas,304.wav,4,3,3,1,2026-10-19 16:00:34
